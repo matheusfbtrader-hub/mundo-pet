@@ -1,0 +1,322 @@
+/* =================================
+   CONFIGURAÇÃO GERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    
+
+    background-image: url("../img/fundo.jpg") ;
+    background-position: center;
+    background-size: 1200px;
+    background-repeat: repeat;
+    background-attachment: fixed;
+    color: #063c2d;
+}
+
+/* =================================
+   CABEÇALHO
+================================= */
+
+header {
+    height: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 10%;
+
+    background-color: #063c2d;
+}
+
+.logo {
+    color: white;
+
+    font-size: 27px;
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+.logo span {
+    color: #73ed79;
+}
+
+.img-logo {
+    height: 50px;
+    width: auto;
+}
+
+.img-logoform {
+    height: 70px;
+    width: auto;
+}
+
+.voltar {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.voltar:hover {
+    color: #73ed79;
+}
+
+
+/* =================================
+   CONTEÚDO PRINCIPAL
+================================= */
+
+main {
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+}
+
+
+/* =================================
+   CAIXA DE LOGIN
+================================= */
+
+.login-container {
+    background-color: white;
+
+    width: 100%;
+    max-width: 420px;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.icone {
+    text-align: center;
+    font-size: 45px;
+
+    margin-bottom: 10px;
+}
+
+.login-container h1 {
+    color: #063c2d;
+
+    text-align: center;
+
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    color: #777;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+
+/* =================================
+   FORMULÁRIO
+================================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    color: #063c2d;
+
+    font-weight: bold;
+
+    margin-bottom: 7px;
+}
+
+input {
+    height: 48px;
+
+    padding: 0 15px;
+
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    margin-bottom: 20px;
+
+    outline: none;
+}
+
+
+/* Quando o usuário clicar no campo */
+
+input:focus {
+    border: 2px solid #59d969;
+}
+
+
+/* =================================
+   ESQUECI A SENHA
+================================= */
+
+.esqueci {
+    text-align: right;
+
+    color: #278b42;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   BOTÃO ENTRAR
+================================= */
+
+button {
+    height: 50px;
+
+    border: none;
+    border-radius: 25px;
+
+    background-color: #59d969;
+
+    color: #063c2d;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #45c757;
+}
+
+
+/* =================================
+   CADASTRO
+================================= */
+
+.cadastro {
+    text-align: center;
+
+    color: #666;
+
+    margin-top: 25px;
+}
+
+.cadastro a {
+    color: #278b42;
+
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: #063c2d;
+    padding: 30px 10%;
+    text-align: center;
+    color: white;
+}
+
+
+/* =================================
+   DARK MODE - LOGIN
+================================= */
+
+/* Fundo da página */
+body.claro {
+    background-image: url("../img/fundo-escuro3.jpg");
+    background-color: #101c17;
+    color: #f3f5ef;
+}
+
+/* Caixa de login */
+.claro .login-container {
+    background-color: #063c2d;
+    color: #ffffff;
+}
+
+/* Título do login */
+.claro .login-container h1 {
+    color: #ffffff;
+}
+
+/* Subtítulo */
+.claro .subtitulo {
+    color: #d1ded5;
+}
+
+/* Nomes dos campos */
+.claro label {
+    color: #ffffff;
+}
+
+/* Campos de texto */
+.claro input {
+    background-color: #173f32;
+    color: #ffffff;
+    border: 1px solid #5c8b70;
+}
+
+/* Texto de exemplo dos campos */
+.claro input::placeholder {
+    color: #b7c9bd;
+}
+
+/* Campo selecionado */
+.claro input:focus {
+    border: 2px solid #73ed79;
+}
+
+/* Link esqueci minha senha */
+.claro .esqueci {
+    color: #73ed79;
+}
+
+/* Texto abaixo do formulário */
+.claro .cadastro {
+    color: #d1ded5;
+}
+
+/* Link para cadastro */
+.claro .cadastro a {
+    color: #73ed79;
+}
+
+/* Botão entrar */
+.claro form button {
+    background-color: #73ed79;
+    color: #063c2d;
+}
+
+/* Efeito ao passar o mouse */
+.claro form button:hover {
+    background-color: #55cf61;
+}
+
+.btnTema {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}

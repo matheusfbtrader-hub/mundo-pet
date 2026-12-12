@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/faleconosco.css">
+    <link rel="stylesheet" href="css/sessao.css">
+
+    <title>Mundo Pet</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logopata.png" alt="Logo Mundo Pet" class="img-logo">
+            <h1>Mundo <strong>Pet</strong></h1>
+        </div>
+
+        <nav>
+            <a class="indexnav" href="index.html">Início</a>
+            <a class="adotarnav" href="adotar.html">Adotar</a>
+            <a class="produtosnav" href="produtos.html">Produtos</a>
+            <a class="faleconosconav" href="faleconosco.html">Fale Conosco</a>
+        </nav>
+
+        <button id="botao-tema" class="btnTema">
+            <img src="img/iconeconstraste.png">
+        </button>
+
+
+        <a class="login" href="login.html">
+            Entrar / Cadastrar
+        </a>
+    </header>
+
+
+    <main class="formulario">
+
+        <section class="ladoesquerdo">
+
+            <h1 class="titulofaleconosco">Fale Conosco</h1>
+
+            <p class="descricao">
+                Se você tiver alguma dúvida, sugestão ou comentário, estamos aqui para ouvir você!<br><br>
+                Preencha o formulário e entraremos em contato o mais breve possível.
+            </p>
+
+            <div class="contatos">
+                <p><img src="img/icone-email.png" alt="Ícone e-mail" class="img-icone">
+                    <strong>E-mail: </strong>faleconosco@mundopet.com
+                </p>
+
+                <p><img src="img/icone-telefone.png" alt="Ícone telefone" class="img-icone">
+                    <strong>Telefone: </strong>(21) 4002-8922
+                </p>
+
+                <p><img src="img/icone-localizacao.png" alt="Ícone localização" class="img-icone">
+                    <strong>Onde estamos: </strong>Rio de Janeiro - RJ
+                </p>
+            </div>
+
+        </section>
+
+        <section class="ladodireito">
+
+            <form onsubmit="enviarFormulario(event)">
+
+                <input class="caixatexto" type="text" id="nome" name="nome" placeholder="Nome completo" required>
+
+                <input class="caixatexto" type="email" id="email" name="email" placeholder="E-mail" required>
+
+                <input class="caixatexto" type="text" id="assunto" name="assunto" placeholder="Assunto" required>
+
+                <textarea class="caixamensagem" id="mensagem" name="mensagem" placeholder="Mensagem" required></textarea>
+
+                <button class="botaoenviar" type="submit">
+                    <strong>Enviar mensagem</strong>
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <div id="toast" class="toast"></div>
+
+    <footer>
+        <div class="rodape">
+            <p>© 2026 Mundo Pet - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    
+    <script src="js/sessao.js"></script>
+    <script src="js/faleconosco.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,517 @@
+/* Remove as margens automáticas do navegador */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* CONFIGURAÇÃO GERAL */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    background-color: #f3f5ef;
+    background-image: url("../img/fundo.jpg");
+    background-repeat: repeat;
+    background-size: 1200px;
+    padding-top: 80px;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    height: 80px;
+    background-color: #063c2d;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+    position: relative;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo {
+    justify-self: start;
+}
+
+.acoes {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: auto;
+}
+
+.inicialcb {
+    color: #73ed79
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo span {
+    font-size: 35px;
+}
+
+.logo h1 {
+    font-size: 28px;
+}
+
+.logo strong {
+    color: #73ed79;
+}
+
+.img-logo {
+    height: 50px;
+    width: auto;
+}
+
+
+/* MENU */
+
+nav {
+    display: flex;
+    gap: 35px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #73ed79;
+}
+
+.indexnav {
+    color: #73ed79
+}
+
+/* BOTÃO LOGIN */
+
+.login {
+    background-color: #3b994e;
+    color: white;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 14px 25px;
+    border-radius: 30px;
+}
+
+
+/* ÁREA PRINCIPAL */
+
+.principal {
+    min-height: 520px;
+
+    background:
+        linear-gradient(90deg,
+            rgba(3, 48, 36, 0.966),
+            rgba(3, 48, 36, 0.700));
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+/*imagem do principal*/
+
+.cabecalho-img {
+    flex: 1;
+    max-width: 720px;
+}
+
+.cabecalho-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 18px;
+    object-fit: cover;
+
+}
+
+/*grade pets*/
+.grade-pets {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px 30px;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 250px));
+    gap: 20px;
+    justify-content: start;
+    align-items: stretch;
+}
+
+/*Cards*/
+
+.card {
+    background: #ffffff;
+    color: #234737;
+    padding: 12px;
+    border-radius: 15px;
+    border: 1px solid #e2eee2;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+
+    display: flex;
+    flex-direction: column;
+
+    transition: transform 0.2s;
+}
+
+/*grade comentarios*/
+
+.grade-avaliacao {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 250px));
+    gap: 20px;
+    justify-content: start;
+    align-items: center;
+}
+
+
+/*Cards*/
+
+.card-avaliacao {
+    background: #ffffff;
+    color: #234737;
+    padding: 13px;
+    border-radius: 15px;
+    border: 1px solid #e2eee2;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+
+    transition: transform 0.2s;
+}
+
+.nome-avaliacao {
+    font-weight: bold;
+    color: #0c9e5c;
+    font-size: 19px;
+    min-height: 10px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+.avaliacao {
+    color: #ffb400;
+    margin: 10px 0;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card .casa {
+    font-size: 13px;
+    color: #607568;
+    margin-bottom: 8px;
+}
+
+.card .nome {
+    font-weight: bold;
+    font-size: 16px;
+    color: #063c2d
+}
+
+.card .idade {
+    color: #234737;
+    font-size: 14px;
+    min-height: auto;
+    margin-bottom: 4px;
+}
+
+.card .raca,
+.card .Cachorros,
+.card .Gatos {
+    font-size: 14px;
+    color: #234737;
+
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 1100px) {}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+
+
+    .filtros {
+        flex-direction: column;
+    }
+
+
+    .card {
+        padding: 10px;
+    }
+
+    .card img {
+        height: 120px;
+    }
+}
+
+
+.card h3 {
+    color: #234737;
+    font-size: 14px;
+    font-weight: normal;
+    min-height: 10px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+.dataavaliacao {
+    font-size: 13px;
+    font-weight: bold;
+    text-align: right;
+    padding: 15px;
+    color: #000000;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif, Geneva, Tahoma, sans-serif
+}
+
+/*box da parte de frase */
+.box {
+
+    background-color: #3b994e;
+    color: rgb(255, 255, 255);
+    width: 1000%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 45px 60px;
+    border-radius: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+/* frase */
+
+.secao-frase {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+
+/*imagem da parte da frase*/
+.frase-imagem img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
+}
+
+.frase-texto {
+    flex: 1;
+    max-width: 560px;
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+/* TEXTO PRINCIPAL */
+
+.conteudo-principal {
+    max-width: 550px;
+}
+
+.conteudo-principal h2 {
+    font-size: 70px;
+    margin-bottom: 5px;
+}
+
+.conteudo-principal h2 span {
+    color: #73ed79;
+}
+
+.conteudo-principal h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.conteudo-principal p {
+    font-size: 18px;
+    line-height: 1.5;
+
+    max-width: 430px;
+
+    margin-bottom: 30px;
+}
+
+
+/* BOTÕES */
+
+.botoes {
+    display: flex;
+    gap: 15px;
+}
+
+.botoes a {
+    padding: 16px 28px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* ADOTAR */
+
+.btn-adotar {
+    background-color: #73ed79;
+    color: #063c2d;
+}
+
+
+/* DOAR */
+
+.btn-doar {
+    color: white;
+
+    border: 2px solid #73ed79;
+}
+
+
+/* EFEITO DOS BOTÕES */
+
+.btn-adotar:hover {
+    background-color: #55cf61;
+}
+
+.btn-doar:hover {
+    background-color: #73ed79;
+    color: #063c2d;
+}
+
+
+/* RODAPÉ */
+
+
+.rodape {
+    background-color: #063c2d;
+    padding: 30px 10%;
+    text-align: center;
+    color: white;
+}
+
+/* TESTANDO O DARK MODE */
+
+.btnTema {
+    position: fixed;
+
+    z-index: 1000;
+
+    width: 20px;
+    height: 20px;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+.claro {
+    color: #55cf61;
+    background-image: url("../img/fundo-escuro3.jpg");
+}
+
+.claro .card {
+    background: #063c2d;
+}
+
+.claro .card .nome {
+    color: #f3f5ef;
+}
+
+.claro card-avaliacao {
+    background-color: rgb(22, 77, 61);
+}
+
+.claro .card .casa {
+    color: #f3f5ef;
+}
+
+.claro .card .idade {
+    color: #f3f5ef;
+}
+
+.claro .card .raca {
+    color: #f3f5ef;
+}
+
+.claro .card .Cachorros {
+    color: #f3f5ef;
+}
+
+.claro .card .Gatos {
+    color: #f3f5ef;
+}
+
+/* Card de avaliação */
+.claro .card-avaliacao {
+    background-color: rgb(22, 77, 61);
+}
+
+.claro .card-avaliacao .nome-avaliacao {
+    color: #f3f5ef;
+}
+
+.claro .card-avaliacao .avaliacao {
+    color: #f5c542;
+    /* dourado para as estrelas */
+}
+
+.claro .card-avaliacao p {
+    color: #f3f5ef;
+}
+
+.claro .card-avaliacao .dataavaliacao {
+    color: #b7c9bf;
+}

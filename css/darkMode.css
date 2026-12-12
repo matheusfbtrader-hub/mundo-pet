@@ -1,0 +1,16 @@
+.claro {
+    color: #55cf61;
+    background-image: url("/img/fundo-escuro3.jpg");
+} 
+.btnTema {
+    size: 50px;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    margin-left: 600px;
+    height: 20px;
+
+  
+} 
+
+    

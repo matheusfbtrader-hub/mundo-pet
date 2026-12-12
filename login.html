@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" href="favicon.png">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/darkMode.css">
+    
+    <title>Login | Mundo Pet</title>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="img/logopata.png" alt="Logo Mundo Pet" class="img-logo">
+            Mundo <span>Pet</span>
+        </a>
+
+         <button id="botao-tema" class="btnTema">
+            <img src="img/iconeconstraste.png">
+        </button>
+
+
+        <a href="index.html" class="voltar">  ← Página inicial </a>
+
+        
+    </header>
+
+
+    <main>
+
+        <div class="login-container">
+
+            <div class="icone">
+                <img src="img/logopata.png" alt="Logo Mundo Pet" class="img-logoform">
+            </div>
+
+            <h1>Bem-vindo!</h1>
+
+            <p class="subtitulo">
+                Entre na sua conta do Mundo Pet
+            </p>
+
+
+            <form method="POST" action="#">
+
+                <label for="email">Usuário</label>
+                <input type="text" id="usuario" name="usuario" maxlength="6" minlength="6" placeholder="Digite seu usuário" required >
+
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" minlength="8" maxlength="8" placeholder="Digite sua senha" required>
+
+                <a href="#" class="esqueci"> Esqueci minha senha </a>
+
+                <button type="submit"> Entrar </button>
+
+            </form>
+
+            <p id="erroLogin" style="color:#c0392b;margin-bottom:10px;"></p>
+            <p class="cadastro"> Ainda não possui uma conta?
+                <a href="cadastro.html"> Cadastre-se </a> </p>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="rodape">
+            <p>© 2026 Mundo Pet - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    
+    <script src="js/login.js"></script>
+  
+
+</body>
+
+</html>

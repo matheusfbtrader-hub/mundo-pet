@@ -1,0 +1,857 @@
+
+/* Inicio */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;  /* A tela desliza suavemente para baixo ao clicar no banner da oferta */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    background-color: #f3f5ef;
+    background-image: url("../img/fundo.jpg");
+    background-repeat: repeat;
+    background-size: 1200px;
+    padding-top: 80px;
+}
+
+
+header {
+    height: 80px;
+    background-color: #063c2d;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+    position: relative;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Logo */
+
+.açoes {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: auto;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo span {
+    font-size: 35px;
+}
+
+.logo h1 {
+    font-size: 28px;
+}
+
+.logo strong {
+    color: #73ed79;
+}
+
+.img-logo {
+    height: 50px;
+    width: auto;
+}
+
+.login {
+    background-color: #3b994e;
+    color: white;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 14px 25px;
+    border-radius: 30px;
+}
+
+
+nav {
+    display: flex;
+    gap: 35px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav .ativo {
+    color: #80e69a;
+}
+
+
+.adotarnav {
+    color: #73ed79
+}
+
+.banner {
+    max-width: 1400px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.banner img {
+    width: 100%;
+    border-radius: 25px;
+    display: block;
+}
+
+
+
+/* Filtros*/
+
+.filtros {
+    display: flex;
+    justify-content: center;
+    margin: 27px auto;
+    padding: 0 20px;
+}
+
+.filtros input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #e2e8e2;
+    border-radius: 10px;
+}
+
+.filtros select {
+    padding: 14px 30px;
+    border: 1px solid #c4efcc;
+    border-radius: 27px;
+    background-color: white;
+    color: #234737;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+.grade-pets {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px 30px;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 250px));
+    gap: 20px;
+    justify-content: start;
+    align-items: stretch;
+}
+
+/*Cards*/
+
+.card {
+    background: #ffffff;
+    color: #234737;
+    padding: 12px;
+    border-radius: 15px;
+    border: 1px solid #e2eee2;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+
+    display: flex;
+    flex-direction: column;
+
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card .casa {
+    font-size: 13px;
+    color: #607568;
+    margin-bottom: 8px;
+}
+
+.card .nome {
+    font-weight: bold;
+    font-size: 16px;
+    color:#063c2d
+    
+}
+
+.card .idade {
+    color: #234737;
+    font-size: 14px;
+    min-height: auto;
+    margin-bottom: 4px;
+}
+
+.card .raca,
+.card .Cachorros,
+.card .Gatos {
+    font-size: 14px;
+    color: #234737;
+    
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+
+.card h3 {
+    color: #234737;
+    font-size: 14px;
+    font-weight: normal;
+    min-height: 10px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+.card button {
+    background: linear-gradient(90deg, #087e48, #20b764);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.card button:hover {
+    background: #006b3d;
+}
+
+
+
+@media (max-width: 1100px) {
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+
+
+    .filtros {
+        flex-direction: column;
+    }
+
+
+    .card {
+        padding: 10px;
+    }
+
+    .card img {
+        height: 120px;
+    }
+
+}
+
+
+/* Titulo adoção */
+
+.titulo-adocao {
+    text-align: center;
+    padding: 30px 20px 10px;
+    color: #063c2d;
+    background-color: #ffffff;
+    border-radius: 25px;
+    padding: 10px;
+    width: 900px;
+    margin: auto;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-adocao h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.titulo-adocao p {
+    font-size: 16px;
+    color: #607568;
+}
+
+/* Rodapé */
+
+.rodape {
+    background-color: #063c2d;
+    padding: 30px 10%;
+    text-align: center;
+    color: white;
+}
+
+
+/* Pop-up de adoção */
+
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.6);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.modal[hidden] {
+    display: none;
+}
+
+
+/* Janela principal */
+
+.conteudo-modal {
+    background-color: white;
+    width: 700px;
+    max-width: 90%;
+    padding: 25px;
+    border-radius: 20px;
+    color: #234737;
+}
+
+.conteudo-modal > h2 {
+    text-align: center;
+    color: #063c2d;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+
+/* Imagem e informação */
+
+.informacoes-adocao {
+    display: flex;
+    gap: 25px;
+}
+
+.imagem-animal {
+    width: 42%;
+}
+
+.imagem-animal img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.detalhes-animal {
+    flex: 1;
+}
+
+.detalhes-animal h2 {
+    font-size: 27px;
+    color: #063c2d;
+    margin-bottom: 10px;
+}
+
+.detalhes-animal p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.detalhes-animal h3 {
+    font-size: 16px;
+    color: #087e48;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+
+/* Confirmar adoção */
+
+#confirmarAdocao {
+    width: 100%;
+    background: linear-gradient(90deg, #087e48, #20b764);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 13px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#confirmarAdocao:hover {
+    background: #006b3d;
+}
+
+
+/* Janela de adoção */
+
+.conteudo-confirmacao {
+    background-color: white;
+    width: 500px;
+    max-width: 90%;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    color: #234737;
+}
+
+.conteudo-confirmacao h2 {
+    color: #063c2d;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.conteudo-confirmacao p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+#fecharConfirmacao {
+    background: linear-gradient(90deg, #087e48, #20b764);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 13px 50px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#fecharConfirmacao:hover {
+    background: #006b3d;
+}
+
+
+/* Ajuste para celulares */
+
+@media (max-width: 600px) {
+
+    .conteudo-modal {
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .informacoes-adocao {
+        flex-direction: column;
+    }
+
+    .imagem-animal {
+        width: 100%;
+    }
+
+    .imagem-animal img {
+        height: 200px;
+    }
+
+}
+
+
+/* Botão fechar pop-up */
+
+.conteudo-modal {
+    position: relative;
+}
+
+#fecharModal {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+
+    background: none;
+    border: none;
+
+    color: #063c2d;
+    font-size: 24px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#fecharModal:hover {
+    color: #20b764;
+}
+
+
+/* Seção de cadastrar animal */
+
+.cadastre-animal {
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 40px;
+
+    background-color: #063c2d;
+    border-radius: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Imagem de Cadastro */
+
+.imagem-cadastro {
+    width: 45%;
+}
+
+.imagem-cadastro img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
+}
+
+/* Texto */
+
+.texto-cadastro {
+    flex: 1;
+    color: white;
+}
+
+.texto-cadastro h2 {
+    font-size: 30px;
+    color: #73ed79;
+    margin-bottom: 20px;
+}
+
+.texto-cadastro p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Botão */
+
+#abrirCadastro {
+    background: linear-gradient(90deg, #087e48, #20b764);
+    color: white;
+
+    border: none;
+    border-radius: 25px;
+
+    padding: 15px 25px;
+    margin-top: 10px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#abrirCadastro:hover {
+    background: #20b764;
+}
+
+
+/* Ajuste para celulares */
+
+@media (max-width: 700px) {
+
+    .cadastre-animal {
+        flex-direction: column;
+        padding: 25px;
+        margin: 30px 15px;
+    }
+
+    .imagem-cadastro {
+        width: 100%;
+    }
+
+    .imagem-cadastro img {
+        height: 220px;
+    }
+
+    .texto-cadastro h2 {
+        font-size: 25px;
+    }
+
+}
+
+
+/* Janela de cadastro */
+
+#modalCadastro .conteudo-modal {
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+#modalCadastro h2 {
+    color: #087e48;
+    margin-bottom: 10px;
+}
+
+#modalCadastro p {
+    margin-bottom: 20px;
+    color: #607568;
+}
+
+/* Formulário */
+
+#formCadastro {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#formCadastro label {
+    font-weight: bold;
+    margin-top: 10px;
+    color: #063c2d;
+}
+
+#formCadastro input[type="text"],
+#formCadastro select,
+#formCadastro textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b8c9bd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#formCadastro input[type="radio"] {
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+#formCadastro textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* Botões */
+
+#formCadastro button,
+#fecharCadastro {
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    background-color: #087e48;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#formCadastro button:hover,
+#fecharCadastro:hover {
+    background-color: #20b764;
+}
+
+#fecharCadastro {
+    margin-top: 10px;
+    width: 100%;
+}
+
+
+/* Janela do Relatório */
+
+#modalRelatorio .conteudo-modal {
+    position: relative;
+    max-width: 700px;
+    padding: 30px;
+}
+
+/* Título Relatório */
+
+#modalRelatorio h2 {
+    color: #063c2d;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* Informações do relatório */
+
+#modalRelatorio p {
+    color: #333;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+#modalRelatorio p:last-of-type {
+    background-color: #e8f5ec;
+    color: #087e48;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Botão X */
+
+#fecharRelatorio {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+
+    background: none;
+    border: none;
+
+    color: #607568;
+    font-size: 28px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#fecharRelatorio:hover {
+    color: #e63946;
+}
+
+
+/* Botão Cadastro REALIZADO/INDISPONÍVEL */
+
+#abrirCadastro:disabled {
+    background: #a5b5a9;
+    color: #ffffff;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+/* Botão olhar relatório */
+
+#olharRelatorio {
+    background: linear-gradient(90deg, #087e48, #20b764);
+    color: white;
+
+    border: none;
+    border-radius: 25px;
+
+    padding: 15px 25px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#olharRelatorio:hover {
+    background: #20b764;
+}
+
+/* Opções de Sim ou Não */
+
+.opcoes-radio {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.opcoes-radio label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    font-weight: normal;
+    margin: 0;
+    cursor: pointer;
+}
+
+.opcoes-radio input[type="radio"] {
+    margin: 0;
+    cursor: pointer;
+}
+
+/* TESTANDO O DARK MODE */
+
+.btnTema {
+    position: fixed;
+
+    z-index: 1000;
+
+    width: 20px;
+    height: 20px;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+.claro {
+    color: #55cf61;
+    background-image: url("../img/fundo-escuro3.jpg");
+}
+
+.claro .card {
+    background: #063c2d;
+}
+
+.claro .card .nome {
+    color: #f3f5ef;
+}
+
+.claro card-avaliacao {
+    background-color: rgb(22, 77, 61);
+}
+
+.claro .card .casa {
+    color: #f3f5ef;
+}
+
+.claro .card .idade {
+    color: #f3f5ef;
+}
+
+.claro .card .raca {    
+    color: #f3f5ef;
+}
+.claro .card .Cachorros {
+    color: #f3f5ef;
+}
+.claro .card .Gatos {
+    color: #f3f5ef;
+}
+
+.claro .titulo-adocao {
+    color: #73ed79;
+    background-color: #063c2d;
+}
+
+.claro .filtroPets {
+    background-color: #173f32;
+    color: #ffffff;
+    border: 1px solid #5c8b70;
+}
+
+.claro .filtroRegiao {
+    background-color: #173f32;
+    color: #ffffff;
+    border: 1px solid #5c8b70;
+}

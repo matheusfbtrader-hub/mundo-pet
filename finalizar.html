@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/finalizar.css">
+
+    <title>Mundo Pet</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logopata.png" alt="Logo Mundo Pet" class="img-logo">
+            <h1>Mundo <strong>Pet</strong></h1>
+        </div>
+
+        <!-- <nav>
+            <a class="indexnav" href="index.html">Início</a>
+            <a class="adotarnav" href="adotar.html">Adotar</a>
+            <a class="produtosnav" href="produtos.html">Produtos</a>
+            <a class="faleconosconav" href="faleconosco.html">Fale Conosco</a>
+        </nav>
+        -->
+
+
+
+       <a type="button" class="botaovoltar" href="produtos.html"> Voltar para a página de produtos</a>
+
+        <button id="botao-tema" class="btnTema">
+            <img src="img/iconeconstraste.png">
+        </button>
+
+    </header>
+
+    <main>
+
+        <div class="container-finalizar">
+
+            <div class="titulo">
+
+                <h1>Finalize a sua compra</h1>
+
+                <h2>Valor total</h2>
+
+            </div>
+
+            <div class="resumo-pedido">
+
+                <p> Total: <strong id="valor-total-final">R$ 0,00</strong></p>
+
+            </div>
+
+            <button class="pagar-pix" data-modal="modal-pix">Pagar com PIX</button>
+
+            <dialog id="modal-pix">
+
+                <form>
+
+                   <h3>Pagamento via Pix Copia e Cola</h3>
+                   <p>Escolha pagar via Pix pelo seu Internet Banking ou app de pagamentos.
+                    Escaneie o código QR ou copie e cole o seguinte código:</p>
+
+                    <img src="img/QR-pagamento.jpg" alt="QRcode pagamento" class="QR-pagamento">
+                
+                   <div class="container-pix" id="container-pix">
+
+                   <div class="codigo-pix" id="codigo-pix">00020126580014br.gov.bcb.pix01368f4c2a10-9b7e-4d31-a82c-55e19f04b120520400005303986540579.905802BR5918LOJA PARCEIRA LTDA6009SAO PAULO62070503***6304B79C</div>
+
+                   </div>
+
+                   <p>⏳ <strong>Aguardando confirmação:</strong> Assim que você concluir a transferência no seu banco, clique no botão abaixo para liberarmos seu pedido. O código expira em <strong>15 minutos</strong>.</p>
+
+                  <button class="modal-pago" data-modal="modal-pix" >confirmar pagamento</button>
+
+                </form>
+
+            </dialog>
+
+        </div>
+
+    </main>
+
+    <div id="toast" class="toast">Compra finalizada com sucesso!✅</div>
+
+    <footer>
+        <div class="rodape">
+            <p>© 2026 Mundo Pet - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+     
+    <script src="js/finalizar.js"></script>
+    
+    
+</body>
+
+</html>

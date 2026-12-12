@@ -1,0 +1,301 @@
+/* Remove as margens automáticas do navegador */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* CONFIGURAÇÃO GERAL */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    background-color: #f3f5ef;
+    background-image: url("../img/fundo.jpg");
+    background-repeat: repeat;
+    background-size: 1200px;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    height: 80px;
+    background-color: #063c2d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10%;
+
+    position: relative;
+}
+
+.faleconosconav {
+    color: #73ed79
+}
+
+.login {
+    background-color: #3b994e;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 14px 25px;
+    border-radius: 30px;
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo span {
+    font-size: 35px;
+}
+
+.logo h1 {
+    font-size: 28px;
+}
+
+.logo strong {
+    color: #73ed79;
+}
+
+.img-logo {
+    height: 50px;
+    width: auto;
+}
+
+
+/* MENU */
+
+nav {
+    display: flex;
+    gap: 35px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #73ed79;
+}
+
+
+/* FORMULARIO CAMPO */
+
+.formulario {
+    display: flex;
+    max-width: 1100px;
+    margin: 80px auto;
+    overflow: hidden;
+    border-radius: 30px;
+}
+
+
+/* FORMULARIO LADO ESQUERDO */
+
+.titulofaleconosco {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #73ed79;
+}
+
+.ladoesquerdo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+    background-color: #063c2d;
+    padding: 50px 80px;
+    width: 50%;
+    height: 600px;
+}
+
+.descricao {
+    font-size: 19px;
+}
+
+.contatos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.contatos p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 19px;
+    color: #ffffff;
+}
+
+.img-icone {
+    height: 35px;
+    width: auto;
+}
+
+/* FORMULARIO LADO DIREITO */
+
+.ladodireito {
+    background-color: #ffffff;
+    padding: 50px;
+    width: 50%;
+    height: 600px;
+}
+
+.caixatexto {
+    padding: 16px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    display: block;
+    width: 100%;
+    border: 1px solid #000000;
+}
+
+.caixamensagem {
+    padding: 18px 28px;
+    height: 180px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    display: block;
+    width: 100%;
+    border: 1px solid #000000;
+    resize: none;
+}
+
+form > input:focus, textarea:focus {
+    border: 3px solid #73ed79;
+    outline: none;
+}
+
+
+/* BOTÃO ENVIAR */
+
+.botaoenviar {
+    width: 100%;
+    padding: 15px;
+    background-color: #73ed79;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.botaoenviar:hover {
+    background-color: #55cf61;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: #063c2d;
+    padding: 30px 10%;
+    text-align: center;
+    color: white;
+    
+}
+
+/* TOAST */
+
+.toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #3b994e;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.toast.mostrar {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(-10px);
+}
+
+.btnTema {
+    position: fixed;
+
+    z-index: 1000;
+
+    width: 20px;
+    height: 20px;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+
+.claro {
+    background-image: url("../img/fundo-escuro3.jpg");
+}
+
+.claro .ladoesquerdo {
+    background-color: #021f17;
+}
+
+.claro .titulofaleconosco {
+    color: #73ed79;
+}
+
+.claro .descricao,
+.claro .contatos p {
+    color: #e6e6e6;
+}
+
+/* Lado direito (antes branco) */
+.claro .ladodireito {
+    background-color: #1c1f1d;
+}
+
+/* Campos de texto e mensagem */
+.claro .caixatexto,
+.claro .caixamensagem {
+    background-color: #2a2e2c;
+    color: #ffffff;
+    border: 1px solid #55cf61;
+}
+
+.claro .caixatexto::placeholder,
+.claro .caixamensagem::placeholder {
+    color: #b5b5b5;
+}
+
+/* Foco nos campos */
+.claro form > input:focus,
+.claro textarea:focus {
+    border: 3px solid #73ed79;
+}
+
+/* Botão enviar */
+.claro .botaoenviar {
+    background-color: #3b994e;
+    color: #ffffff;
+}
+
+.claro .botaoenviar:hover {
+    background-color: #55cf61;
+}

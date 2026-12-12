@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Mundo Pet - Produtos</title>
+
+    <link rel="stylesheet" href="css/produtos.css">
+    <link rel="stylesheet" href="css/sessao.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logopata.png" alt="Logo Mundo Pet" class="img-logo">
+            <h1>Mundo <strong>Pet</strong></h1>
+        </div>
+
+        <nav>
+            <a class="indexnav" href="index.html">Início</a>
+            <a class="adotarnav" href="adotar.html">Adotar</a>
+            <a class="produtosnav" href="produtos.html">Produtos</a>
+            <a class="faleconosconav" href="faleconosco.html">Fale Conosco</a>
+        </nav>
+
+        <button id="botao-tema" class="btnTema">
+            <img src="img/iconeconstraste.png">
+        </button>
+
+        <div class="acoes-header">
+            <button type="button" id="btnCarrinho" class="botao-carrinho"
+                    aria-label="Abrir carrinho" aria-controls="carrinho" aria-expanded="false">
+                🛒 <span id="contador">0</span>
+            </button>
+
+            <a class="login" href="login.html">
+                Entrar / Cadastrar
+            </a>
+        </div>
+    </header>
+
+    <section class="banner">
+        <a href="#buscarProdutos">
+            <img src="img/bannerprodutos2.jpg" alt="Ofertas">
+        </a>
+    </section>
+
+
+    <main class="container">
+
+        <!--filtros-->
+        <aside class="categorias" id="menuCategorias">
+            <h2>🐾 Categorias</h2>
+
+            <a href="#" class="selecionado" data-filtro="todos">Todos</a>
+            <a href="#" data-filtro="racao">Ração</a>
+            <a href="#" data-filtro="petiscos">Petiscos</a>
+            <a href="#" data-filtro="higiene-beleza">Higiene e Beleza</a>
+            <a href="#" data-filtro="brinquedos">Brinquedos</a>
+            <a href="#" data-filtro="acessorios">Acessórios</a>
+            <a href="#" data-filtro="saude-medicamentos">Saúde e Medicamentos</a>
+            <a href="#" data-filtro="gatos">Gatos</a>
+            <a href="#" data-filtro="cachorros">Cachorros</a>
+            <a href="#" data-filtro="passaros">Pássaros</a>
+            
+
+            <div class="parceiros">
+                <h3>🚚 Lojas parceiras</h3>
+                <p>Compre com segurança em nossas lojas!</p>
+            </div>
+        </aside>
+
+       
+    <section class="produtos">
+
+    <div class="filtros">
+
+        <input type="text"id="buscarProdutos"placeholder="Buscar produtos...">
+
+        <select id="ordenarProdutos">
+            <option value="mais-vendidos">Mais vendidos</option>
+            <option value="menor-preco">Menor preço</option>
+            <option value="maior-preco">Maior preço</option>
+        </select>
+
+    </div>
+
+
+            <!--produtos-->
+            <div class="grade-produtos" id="gradeProdutos">
+
+                <article class="card" data-categorias="racao cachorros" data-vendidos="150">
+                    <img src="img/produtos/raçao premium caes.webp"
+                         alt="Ração para cães">
+                    <p class="loja">🏬 Petlove</p>
+                    <h3>Ração Premium para Cães 15kg</h3>
+                    <p class="descricao">Ração de alta qualidade para cães adultos, com ingredientes selecionados para uma nutrição completa.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 189,90</p>
+                    <button type="button" id="btnRacao">🛒 Adicionar ao carrinho</button>
+                </article>
+
+                <article class="card" data-categorias="petiscos cachorros" data-vendidos="120">
+                    <img src="img/produtos/petisco caes.jpg"
+                         alt="Petisco para cães">
+                    <p class="loja">🏬 Cobasi</p>
+                    <h3>Petisco para Cães 500g</h3>
+                    <p class="descricao">Delicioso petisco para cães, feito com ingredientes naturais e sabor irresistível.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 24,90</p>
+                    <button type="button" id="btnPetisco">🛒 Adicionar ao carrinho</button>
+                </article>
+
+                <article class="card" data-categorias="brinquedos cachorros" data-vendidos="80">
+                    <img src="img/produtos/brinquedo caes.jpg"
+                         alt="Brinquedo para cães">
+                    <p class="loja">🏬 Petz</p>
+                    <h3>Brinquedo para Cachorros</h3>
+                    <p class="descricao">Brinquedo interativo para cães, ideal para estimular a mente e manter seu pet ativo e feliz.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 59,90</p>
+                    <button type="button" id="btnBrinquedo">🛒 Adicionar ao carrinho</button>
+                </article>
+
+                <article class="card" data-categorias="higiene-beleza cachorros" data-vendidos="60">
+                    <img src="img/produtos/shampoo caes.jpg"
+                         alt="Shampoo para cães">
+                    <p class="loja">🏬 Petz</p>
+                    <h3>Shampoo Neutro para Cães</h3>
+                    <p class="descricao">Shampoo neutro para cães, ideal para todos os tipos de pelagem, proporcionando limpeza e cuidado sem irritar a pele.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 19,90</p>
+                    <button type="button" id="btnShampoo">🛒 Adicionar ao carrinho</button>
+                </article>
+
+
+
+
+                <article class="card" data-categorias="racao gatos" data-vendidos="100">
+                    <img src="img/produtos/raçao gatos premium.webp"
+                         alt="Ração para Gatos">
+                    <p class="loja">🏬 Petlove</p>
+                    <h3>Ração Pro para Felinos 10Kg</h3>
+                    <p class="descricao">Ração de alta qualidade para felinos, com ingredientes selecionados para uma nutrição completa.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 69,90</p>
+                    <button type="button" id="btnRacaoGato">🛒 Adicionar ao carrinho</button>
+                </article>
+
+
+                <article class="card" data-categorias="acessorios brinquedos gatos" data-vendidos="90">
+                    <img src="img/produtos/arranhador.webp"
+                         alt="Arranhador para Felinos">
+                    <p class="loja">🏬 Feliner</p>
+                    <h3>Arranhador para Felinos</h3>
+                    <p class="descricao">Arranhador para felinos, ideal para satisfazer o comportamento natural de arranhar e manter as garras em boas condições.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 256,99</p>
+                    <button type="button" id="btnArranhador">🛒 Adicionar ao carrinho</button>
+                </article>
+
+
+
+                <article class="card" data-categorias="acessorios gatos" data-vendidos="70">
+                    <img src="img/produtos/bebedouro gato.webp"
+                         alt="Bebedouro para Felinos">
+                    <p class="loja">🏬 Amazon</p>
+                    <h3>Bebedouro para Felinos</h3>
+                    <p class="descricao">Bebedouro para felinos, ideal para garantir que seu animal tenha acesso a água fresca e limpa o tempo todo.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 39,90</p>
+                    <button type="button" id="btnBebedouro">🛒 Adicionar ao carrinho</button>
+                </article>
+
+
+                <article class="card" data-categorias="higiene-beleza gatos" data-vendidos="50">
+                    <img src="img/produtos/escova gato.webp"
+                         alt="Escova para Felinos">
+                    <p class="loja">🏬 Peluggi</p>
+                    <h3>Escova para Felinos</h3>
+                    <p class="descricao">Escova para felinos, ideal para manter a pelagem saudável e livre de nós.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 79,90</p>
+                    <button type="button" id="btnEscova">🛒 Adicionar ao carrinho</button>
+                </article>
+
+
+                <article class="card" data-categorias="saude-medicamentos passaros" data-vendidos="40">
+                    <img src="img/produtos/Allax 5ml Jofadel.webp"
+                         alt="Allax 5ml Jofadel">
+                    <p class="loja">🏬 Amazon</p>
+                    <h3>Allax 5ml Jofadel</h3>
+                    <p class="descricao">Medicamento para aves, ideal para tratar infecções respiratórias e problemas gastrointestinais.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 59,90</p>
+                    <button type="button" id="btnRemedioPa">🛒 Adicionar ao carrinho</button>
+                </article>
+
+                <article class="card" data-categorias="racao passaros" data-vendidos="30">
+                    <img src="img/produtos/Mistura Pássaros de Jardim do Vale 5kg.webp"
+                         alt="Mistura Pássaros de Jardim do Vale">
+                    <p class="loja">🏬 Petz</p>
+                    <h3>Mistura Pássaros de Jardim do Vale 5kg</h3>
+                    <p class="descricao">Ração completa para pássaros, com ingredientes naturais e nutrientes essenciais.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 36,90</p>
+                    <button type="button" id="btnMisturaPassaros">🛒 Adicionar ao carrinho</button>
+                </article>
+
+                <article class="card" data-categorias="brinquedos cachorros" data-vendidos="80">
+                    <img src="img/produtos/Mordedor Pelúcia Para Cachorro.webp"
+                         alt="Mordedor de Pelúcia para Cachorro">
+                    <p class="loja">🏬 Amazon</p>
+                    <h3>Mordedor de Pelúcia para Cachorro</h3>
+                    <p class="descricao">Mordedor de pelúcia para cães, ideal para brincar e aliviar o estresse do seu pet.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 19,90</p>
+                    <button type="button" id="btnMordedor">🛒 Adicionar ao carrinho</button>
+                </article>
+
+
+                <article class="card" data-categorias="saude-medicamentos" data-vendidos="60">
+                    <img src="img/produtos/Vetaglos Pomada 20G.webp"
+                         alt="Vetaglos Pomada 20G">
+                    <p class="loja">🏬 Amazon</p>
+                    <h3>Vetaglos Pomada 20G</h3>
+                    <p class="descricao">Pomada para tratamento de feridas e irritações na pele de cães.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 47,90</p>
+                    <button type="button" id="btnPomada">🛒 Adicionar ao carrinho</button>
+                </article>
+
+                <article class="card" data-categorias="acessorios cachorros" data-vendidos="50">
+                    <img src="img/produtos/Coleira Toh Cabresto.webp"
+                         alt="Coleira Toh Cabresto">
+                    <p class="loja">🏬 Petz</p>
+                    <h3>Coleira Toh Cabresto</h3>
+                    <p class="descricao">Coleira cabresto para cães, ideal para passeios e treinamentos.</p>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="preco">R$ 38,90</p>
+                    <button type="button" id="btnColeira">🛒 Adicionar ao carrinho</button>
+                </article>
+
+
+                <article class="card" data-categorias="acessorios cachorros" data-vendidos="40">
+                    <img src="img/produtos/Chalesco Colar Elizabetano.webp"
+                         alt="Chalesco Colar Elizabetano para Cães">
+                    <p class="loja">🏬 Petz</p>
+                    <h3>Chalesco Colar Elizabetano para Cães</h3>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="descricao">Colar elizabetano para cães, ideal para evitar que o pet lamba feridas ou pontos cirúrgicos.</p>
+                    <p class="preco">R$ 12,90</p>
+                    <button type="button" id="btnChalesco">🛒 Adicionar ao carrinho</button>
+                </article>
+
+                <article class="card" data-categorias="acessorios cachorros" data-vendidos="30">
+                    <img src="img/produtos/Roupa dino.webp"
+                         alt="Roupa de Inverno para Cães">
+                    <p class="loja">🏬 Amazon</p>
+                    <h3>Roupa de Inverno para Cães</h3>
+                    <p class="avaliacao">★★★★★</p>
+                    <p class="descricao">Roupa de inverno para cães, ideal para manter seu pet quente e confortável durante as temperaturas frias.</p>
+                    <p class="preco">R$ 29,90</p>
+                    <button type="button" id="btnRoupa">🛒 Adicionar ao carrinho</button>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+         <!--carrinho-->
+
+    <aside id="carrinho" class="painel-carrinho" aria-label="Meu carrinho" aria-hidden="true">
+        <div class="cabecalho-carrinho">
+            <h2>🛒 Meu Carrinho</h2>
+            <button type="button" id="btnFechar" class="fechar-carrinho" aria-label="Fechar carrinho">✕</button>
+        </div>
+
+        <div id="itens-carrinho">
+            <p class="carrinho-vazio">Seu carrinho está vazio.</p>
+        </div>
+
+        <div class="rodape-carrinho">
+            <h3>Total: R$ <span id="total">0,00</span></h3>
+
+            <a type="button" id="btnFinalizar" href="finalizar.html">Finalizar Compra</a>
+            
+        </div>
+    </aside>
+
+    <div id="toast" class="toast"></div>
+
+    <!--rodape-->
+    <footer>
+        <div class="logo">
+            <img src="img/logopata.png" alt="Logo Mundo Pet" class="img-logo">
+            <h1>Mundo <strong>Pet</strong></h1>
+        </div>
+        
+        <div class="iconesfooter">
+            <p><img src="img/icone-entrega.png" alt="Icone de Entrega" class="img-icone"> Entrega Segura</p>
+            <p><img src="img/icone-compra.png" alt="Icone de Compras" class="img-icone"> Compras Protegidas</p>
+            <p><img src="img/icone-adote.png" alt="Icone de Adote" class="img-icone"> Ajude um Pet Adotando</p>
+        </div>
+
+        <div class="rodape">
+            <p>© 2026 Mundo Pet - Todos os direitos reservados.</p>
+        </div>
+
+    </footer>
+
+    
+    
+    
+    <script src="js/sessao.js"></script>
+    <script src="js/produtos.js"></script>
+    
+    
+</body>
+</html>

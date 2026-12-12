@@ -1,0 +1,510 @@
+/* =================================
+   CONFIGURAÇÃO GERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    
+    background-image: url("../img/Fundo.jpg") ;
+    background-position: center;
+    background-size: 1200px;
+    background-repeat: repeat;
+    color: #063c2d;
+}
+
+
+/* =================================
+   CABEÇALHO
+================================= */
+
+header {
+    height: 80px;
+    background-color: #063c2d;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+}
+
+.logo {
+    color: white;
+    display: flex;
+    align-items: center;
+    font-size: 27px;
+    font-weight: bold;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #73ed79;
+}
+
+.imglogo{
+    height: 50px;
+    width: auto;
+}
+
+.logo strong{
+    color: #73ed79;
+}
+
+.logo H1{
+    font-size: 28px;
+}
+
+.voltar {
+    color: white;
+
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+.voltar:hover {
+    color: #73ed79;
+}
+
+
+/* =================================
+   ÁREA PRINCIPAL
+================================= */
+
+main {
+    display: flex;
+    justify-content: center;
+
+    padding: 50px 20px;
+}
+
+
+/* =================================
+   CAIXA DO CADASTRO
+================================= */
+
+.cadastro-container {
+    background-color: white;
+
+    width: 100%;
+    max-width: 650px;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+}
+
+.img-logo {
+    height: 80px;
+    width: auto;
+}
+
+
+/* =================================
+   TÍTULO
+================================= */
+
+.titulo {
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+.icone {
+    font-size: 45px;
+
+    margin-bottom: 10px;
+}
+
+.titulo h1 {
+    font-size: 32px;
+
+    margin-bottom: 5px;
+}
+
+.titulo p {
+    color: #777;
+}
+
+
+/* =================================
+   FORMULÁRIO
+================================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form > label {
+    font-weight: bold;
+
+    margin-bottom: 7px;
+}
+
+form input:not([type="radio"]) {
+    height: 48px;
+
+    border: 1px solid #ccc;
+    border-radius: 10px;
+
+    padding: 0 15px;
+
+    font-size: 15px;
+
+    margin-bottom: 20px;
+
+    outline: none;
+}
+
+form > input:focus {
+    border: 2px solid #59d969;
+}
+
+/* =================================
+   BOLOCO TELEFONE
+================================= */
+
+#blocotelefone {
+    display: flex;
+    align-items: center;
+    
+}
+
+#blocotelefone input{
+     height: 48px;
+
+    border: 1px solid #ccc;
+    border-radius: 10px;
+
+    padding: 0 15px;
+
+    font-size: 15px;
+
+    margin-bottom: 20px;
+
+    outline: none;
+}
+
+#ddd {
+    width: 50px;
+}
+
+#celular {
+    width: 180px;
+}
+
+/* =================================
+   SEXO
+================================= */
+
+.sexo {
+    display: flex;
+
+    gap: 30px;
+
+    margin-bottom: 20px;
+
+}
+
+.corbt {
+    accent-color: #02a902;
+    cursor: pointer;
+    
+}
+
+.sexo label {
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+
+    color: #555;
+}
+
+
+/* =================================
+   BOTÃO
+================================= */
+
+.botaocadastro {
+    height: 52px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: #59d969;
+
+    color: #063c2d;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-top: 10px;
+}
+
+.botaocadastro:hover {
+    background-color: #45c757;
+}
+
+.buscarcep {
+    border: none;
+    cursor: pointer;
+    background-color: #fa8b8b;
+    text-align: right;
+    color: black;
+}
+
+
+/* =================================
+   LOGIN
+================================= */
+
+.login {
+    text-align: center;
+
+    color: #666;
+
+    margin-top: 25px;
+}
+
+.login a {
+    color: #278b42;
+
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+/* =================================
+   Mensagens de erro 
+================================= */
+
+#errosenha{
+    color:red;
+    text-align: right;
+    font-size: 13px;
+}
+
+#erroemail{
+    color:red;
+    font-size: 13px;
+    display: right;
+    text-align: right;
+}
+
+#erroIdade {
+    color:red;
+    font-size: 13px;
+    display: right;
+    text-align: right;
+}
+
+#errologin {
+    color:red;
+    font-size: 13px;
+    display: right;
+    text-align: right;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: #063c2d;
+    padding: 30px 10%;
+    text-align: center;
+    color: white;
+}
+
+/* =================================
+   Moal final pagina de login
+================================= */
+
+ .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-cont {
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+.modal-cont h2 {
+    margin-bottom: 15px;
+}
+
+.modal-cont p {
+    margin-bottom: 20px;
+}
+
+.botaocontinuar {
+    background: #063c2d;
+    color: #ffffff;
+    font-size: 18px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+
+/* =================================
+   DARK MODE - IGUAL AO LOGIN
+================================= */
+
+body.claro {
+    background-image: url("../img/fundo-escuro3.jpg");
+    background-color: #101c17;
+    color: #ffffff;
+}
+
+/* Caixa principal */
+
+.claro .cadastro-container {
+    background-color: #063c2d;
+    color: #ffffff;
+}
+
+/* Título e subtítulo */
+
+.claro .titulo h1 {
+    color: #ffffff;
+}
+
+.claro .titulo p {
+    color: #d1ded5;
+}
+
+/* Nomes dos campos */
+
+.claro form > label {
+    color: #ffffff;
+}
+
+/* Campos do formulário */
+
+.claro form input:not([type="radio"]) {
+    background-color: #173f32;
+    color: #ffffff;
+    border: 1px solid #5c8b70;
+}
+
+/* Texto dentro dos campos */
+
+.claro form input::placeholder {
+    color: #b7c9bd;
+}
+
+/* Campo selecionado */
+
+.claro form input:not([type="radio"]):focus {
+    border: 2px solid #73ed79;
+}
+
+/* DDD e celular */
+
+.claro #blocotelefone input {
+    background-color: #173f32;
+    color: #ffffff;
+    border: 1px solid #5c8b70;
+}
+
+/* Sexo */
+
+.claro .sexo label {
+    color: #ffffff;
+}
+
+/* Botão cadastrar */
+
+.claro .botaocadastro {
+    background-color: #73ed79;
+    color: #063c2d;
+}
+
+.claro .botaocadastro:hover {
+    background-color: #55cf61;
+}
+
+/* Link para login */
+
+.claro .login {
+    color: #d1ded5;
+}
+
+.claro .login a {
+    color: #73ed79;
+}
+
+/* Modal de sucesso */
+
+.claro .modal-cont {
+    background-color: #063c2d;
+    color: #ffffff;
+}
+
+.claro .botaocontinuar {
+    background-color: #73ed79;
+    color: #063c2d;
+}
+
+/* Mensagens de erro */
+
+.claro #errosenha,
+.claro #erroemail,
+.claro #erroIdade,
+.claro #errologin,
+.claro #erroNome {
+    color: #ff9999;
+}
+
+
+/* =================================
+   BOTÃO DE ACESSIBILIDADE
+================================= */
+
+.acoes {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-left: auto;
+}
+
+.btnTema {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    padding: 0;
+
+    width: 20px;
+    height: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
