@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mundo Pet - adoção</title>
+
+    <link rel="stylesheet" href="css/adotar.css">
+    <link rel="stylesheet" href="css/sessao.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <img src="img/logopata.png" alt="Logo Mundo Pet" class="img-logo">
+            <h1>Mundo <strong>Pet</strong></h1>
+        </div>
+
+        <nav>
+            <a class="indexnav" href="index.html">Início</a>
+            <a class="adotarnav" href="adotar.html">Adotar</a>
+            <a class="produtosnav" href="produtos.html">Produtos</a>
+            <a class="faleconosconav" href="faleconosco.html">Fale Conosco</a>
+        </nav>
+
+        <div class="açoes">
+
+            <button id="botao-tema" class="btnTema">
+                <img src="img/iconeconstraste.png">
+            </button>
+
+            <a class="login" href="login.html">
+                Entrar / Cadastrar
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <section class="banner">
+        <img src="img/Banneradocao.jpg" alt="Venha conhecer seu novo melhor amigo!">
+    </section>
+
+    <section class="titulo-adocao">
+        <h1>Encontre seu novo melhor amigo!</h1>
+        <p>Conheça nossos animais disponíveis para adoção e encontre um novo companheiro para sua família.</p>
+    </section>
+
+
+    <section class="pets">
+
+
+        <div class="filtros">
+
+            <select id="filtroPets" class="filtroPets">
+                <option value="todos">Todos os pets</option>
+                <option value="gato">Gatos</option>
+                <option value="cachorro">Cachorros</option>
+            </select>
+
+            <select id="filtroRegiao" class="filtroRegiao">
+                <option value="todas">Todas as regiões</option>
+                <option value="campo-grande">Campo Grande</option>
+                <option value="cosmos">Cosmos</option>
+                <option value="bangu">Bangu</option>
+                <option value="santissimo">Santíssimo</option>
+                <option value="santa-cruz">Santa Cruz</option>
+            </select>
+
+        </div>
+
+
+        <div class="grade-pets">
+
+            <article class="card" data-regiao="campo-grande" data-tipo="cachorro">
+                <img src="img/pets/01pipoca.jpg" alt="Pipoca">
+                <p class="casa">🏠 RJ - Campo grande</p>
+                <h3 class="nome">Pipoca</h3>
+                <p class="Cachorros">Cachorro</p>
+                <p class="idade">3 meses</p>
+                <p class="raca">Vira-Lata</p>
+
+
+                <button type="button" class="btninteresse">💚 Tenho interesse</button>
+            </article>
+
+            <article class="card" data-regiao="cosmos" data-tipo="cachorro">
+                <img src="img/pets/02 toby.jpg" alt="toby">
+                <p class="casa">🏠 RJ - Cosmos</p>
+                <h3 class="nome">Toby</h3>
+                <p class="Cachorros">Cachorro</p>
+                <p class="idade">4 meses</p>
+                <p class="raca">Vira-Lata</p>
+
+
+                <button type="button" class="btninteresse">💚 Tenho interesse</button>
+            </article>
+
+            <article class="card" data-regiao="bangu" data-tipo="cachorro">
+                <img src="img/pets/03 bob.jpg" alt="Bob">
+                <p class="casa">🏠 RJ - Bangu</p>
+                <h3 class="nome">Bob</h3>
+                <p class="Cachorros">Cachorro</p>
+                <p class="idade">2 anos</p>
+                <p class="raca">Vira-Lata</p>
+
+
+                <button type="button" class="btninteresse">💚 Tenho interesse</button>
+            </article>
+
+
+            <article class="card" data-regiao="santissimo" data-tipo="gato">
+                <img src="img/pets/botas.jpg" alt="Botas">
+                <p class="casa">🏠 RJ - Santíssimo</p>
+                <h3 class="nome">Botas</h3>
+                <p class="Gatos">Gato</p>
+                <p class="idade">2 anos</p>
+                <p class="raca">Mosqueteiro </p>
+
+                <button type="button" class="btninteresse">💚 Tenho interesse</button>
+            </article>
+
+
+            <article class="card" data-regiao="santissimo" data-tipo="cachorro">
+                <img src="img/pets/04 mel.jpg" alt="Mel">
+                <p class="casa">🏠 RJ - Santíssimo</p>
+                <h3 class="nome">Mel</h3>
+                <p class="Cachorros">Cachorro</p>
+                <p class="idade">1 ano e meio</p>
+                <p class="raca">Vira-Lata</p>
+
+
+
+                <button type="button" class="btninteresse">💚 Tenho interesse</button>
+            </article>
+
+            <article class="card" data-regiao="campo-grande" data-tipo="gato">
+                <img src="img/pets/05 chico.jpg" alt="Chico">
+                <p class="casa">🏠 RJ - Campo Grande</p>
+                <h3 class="nome">Chico</h3>
+                <p class="Gatos">Gato</p>
+                <p class="idade">1 ano</p>
+                <p class="raca">SRD malhado</p>
+
+
+                <button type="button" class="btninteresse">💚 Tenho interesse</button>
+            </article>
+
+
+            <article class="card" data-regiao="bangu" data-tipo="gato">
+                <img src="img/pets/06 oliver.jpg" alt="Oliver">
+                <p class="casa">🏠 RJ - Bangu</p>
+                <h3 class="nome">Oliver</h3>
+                <p class="Gatos">Gato</p>
+                <p class="idade">6 meses</p>
+                <p class="raca">SRD malhado</p>
+
+
+                <button type="button" class="btninteresse">💚 Tenho interesse</button>
+            </article>
+
+
+
+            <article class="card" data-regiao="santa-cruz" data-tipo="gato">
+                <img src="img/pets/07 luna.jpg" alt="Luna">
+                <p class="casa">🏠 RJ - Santa Cruz</p>
+                <h3 class="nome">Luna</h3>
+                <p class="Gatos">Gato</p>
+                <p class="idade"> 2 anos</p>
+                <p class="raca">SRD </p>
+
+
+                <button type="button" class="btninteresse">💚 Tenho interesse</button>
+            </article>
+
+
+
+
+            <article class="card" data-regiao="bangu" data-tipo="gato">
+                <img src="img/pets/08 simba.jpg" alt="Simba">
+                <p class="casa">🏠 RJ - Bangu</p>
+                <h3 class="nome">Simba</h3>
+                <p class="Gatos">Gato</p>
+                <p class="idade">8 meses</p>
+                <p class="raca">SRD </p>
+
+
+                <button type="button" class="btninteresse">💚 Tenho interesse</button>
+            </article>
+
+            <article class="card" data-regiao="campo-grande" data-tipo="cachorro">
+                <img src="img/pets/orelha.jpg" alt="Orelha">
+                <p class="casa">🏠 RJ - Campo grande</p>
+                <h3 class="nome">Orelha</h3>
+                <p class="Cachorros">Cachorro</p>
+                <p class="idade">4 anos</p>
+                <p class="raca">Vira-Lata</p>
+
+
+                <button type="button" class="btninteresse">💚 Tenho interesse</button>
+            </article>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- SEÇÃO CADASTRE UM ANIMAL -->
+
+    <section class="cadastre-animal" id="cadastre-animal">
+
+        <!-- IMAGEM -->
+
+        <div class="imagem-cadastro">
+            <img src="img/cadastreseuanimal.jpg" alt="Filhote para cadastro">
+        </div>
+
+
+        <!-- TEXTO E BOTÃO -->
+
+        <div class="texto-cadastro">
+
+            <h2>Cadastre um animal!</h2>
+
+            <p>
+                O processo de cadastro é criterioso e segue algumas
+                regras importantes. Apenas animais filhotes, que não
+                tenham tido muita convivência com seus resgatantes
+                ou cuidadores, podem ser cadastrados.
+            </p>
+
+            <p>
+                Lembre-se: adotar é um ato sério e responsável.
+                Por isso, não leve esse processo como uma brincadeira.
+                Cada cadastro passará por uma avaliação da nossa equipe.
+            </p>
+
+            <button type="button" id="abrirCadastro">
+                Cadastre o animal aqui!
+            </button>
+
+            <button type="button" id="olharRelatorio" hidden>
+                📋 Olhar relatório
+            </button>
+
+
+
+
+
+            <!-- JANELA DO RELATÓRIO -->
+
+            <div id="modalRelatorio" class="modal" hidden>
+
+                <div class="conteudo-modal">
+
+                    <h2>Relatório do cadastro</h2>
+
+                    <button type="button" id="fecharRelatorio">×</button>
+
+                    <p><strong>Nome do animal:</strong> <span id="relatorioNome"></span></p>
+
+                    <p><strong>Tipo de animal:</strong> <span id="relatorioTipo"></span></p>
+
+                    <p><strong>É filhote?</strong> <span id="relatorioFilhote"></span></p>
+
+                    <p><strong>Qual o sexo do animal?</strong> <span id="relatorioSexo"></span></p>
+
+                    <p><strong>Já teve convivência com pessoas?</strong> <span id="relatorioConvivencia"></span></p>
+
+                    <p><strong>Recebeu atendimento veterinário?</strong> <span id="relatorioVeterinario"></span></p>
+
+                    <p><strong>Possui alguma doença ou condição especial?</strong> <span id="relatorioCondicao"></span>
+                    </p>
+
+                    <p><strong>Mais informações:</strong> <span id="relatorioDescricao"></span></p>
+
+                    <p>
+                        Em breve nossa equipe irá entrar em contato com você.
+                        Fique atento ao seu e-mail ou telefone!
+                    </p>
+
+
+
+                </div>
+
+            </div>
+
+
+    </section>
+
+
+    <!-- JANELA DE CADASTRO DO ANIMAL -->
+
+    <div id="modalCadastro" class="modal" hidden>
+
+        <div class="conteudo-modal">
+
+            <h2>Cadastro de animal</h2>
+
+            <p>Responda às perguntas abaixo para cadastrar o animal.</p>
+
+            <form id="formCadastro">
+
+                <label>Qual é o nome provisório do animal?</label>
+                <input type="text" id="nomeCadastro" required>
+
+                <label>Qual é o tipo de animal?</label>
+                <select id="tipoCadastro" required>
+                    <option value="">Selecione</option>
+                    <option value="Cachorro">Cachorro</option>
+                    <option value="Gato">Gato</option>
+                </select>
+
+                <label>O animal é filhote?</label>
+
+                <div class="opcoes-radio">
+                    <label>
+                        <input type="radio" name="filhote" value="Sim" required>
+                        Sim
+                    </label>
+
+                    <label>
+                        <input type="radio" name="filhote" value="Não">
+                        Não
+                    </label>
+                </div>
+
+                <label>Qual o sexo do animal?</label>
+
+                <div class="opcoes-radio">
+                    <label>
+                        <input type="radio" name="sexo" value="Macho" required>
+                        Macho
+                    </label>
+
+                    <label>
+                        <input type="radio" name="sexo" value="Fêmea">
+                        Fêmea
+                    </label>
+                </div>
+
+                <label>Ele já teve convivência com pessoas?</label>
+
+                <div class="opcoes-radio">
+                    <label>
+                        <input type="radio" name="convivencia" value="Sim" required>
+                        Sim
+                    </label>
+
+                    <label>
+                        <input type="radio" name="convivencia" value="Não">
+                        Não
+                    </label>
+                </div>
+
+                <label>O animal já recebeu atendimento veterinário?</label>
+
+                <div class="opcoes-radio">
+                    <label>
+                        <input type="radio" name="veterinario" value="Sim" required>
+                        Sim
+                    </label>
+
+                    <label>
+                        <input type="radio" name="veterinario" value="Não">
+                        Não
+                    </label>
+                </div>
+
+                <label>Ele possui alguma doença ou condição especial?</label>
+
+                <div class="opcoes-radio">
+                    <label>
+                        <input type="radio" name="condicao" value="Sim" required>
+                        Sim
+                    </label>
+
+                    <label>
+                        <input type="radio" name="condicao" value="Não">
+                        Não
+                    </label>
+                </div>
+
+
+                <label>Conte um pouco mais sobre o animal:</label>
+                <textarea id="descricaoCadastro"></textarea>
+
+                <!-- BOTÃO DE CONFIRMAÇÃO -->
+
+                <button type="submit" data-toaster="id">Confirmar cadastro</button>
+    
+        
+            <script>
+
+            </script>
+
+            </form>
+
+            <button type="button" id="fecharCadastro">
+                Fechar
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- POP-UP DE INFORMAÇÕES PARA ADOÇÃO -->
+
+    <div id="modalAdocao" class="modal" hidden>
+
+
+        <div class="conteudo-modal">
+
+            <button type="button" id="fecharModal">X</button>
+
+            <h2>Informações para Adoção</h2>
+
+            <div class="informacoes-adocao">
+
+                <!-- IMAGEM DO ANIMAL -->
+
+                <div class="imagem-animal">
+                    <img id="imagemModal" src="img/pets/02 toby.jpg" alt="Foto do animal">
+                </div>
+
+
+                <!-- INFORMAÇÕES DO ANIMAL -->
+
+                <div class="detalhes-animal">
+
+                    <h2 id="nomeModal">Toby</h2>
+
+                    <p id="tipoModal">Cachorro</p>
+                    <p id="idadeModal">4 meses</p>
+                    <p id="regiaoModal">RJ - Cosmos</p>
+                    <p id="racaModal">Vira-Lata</p>
+
+                    <h3>Requisitos para adoção:</h3>
+
+                    <p>Ser maior de 18 anos.(Obrigatório)</p>
+                    <p>Apresentar documento com foto</p>
+                    <p>Realizar uma entrevista com nossa equipe</p>
+
+                    <h3>Personalidade:</h3>
+
+                    <p id="personalidadeModal">
+                        Brincalhão, carinhoso e muito esperto!
+                    </p>
+
+                    <!-- BOTÃO DE CONFIRMAÇÃO -->
+
+                    <button type="button" id="confirmarAdocao">
+                        💚 Confirmar Adoção
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- POP-UP DE ADOÇÃO CONFIRMADA -->
+
+    <div id="modalConfirmacao" class="modal" hidden>
+
+        <div class="conteudo-confirmacao">
+
+            <h2>💚 Sua adoção foi confirmada!</h2>
+
+            <p>
+                Em breve nossa equipe entrará em contato com você!
+            </p>
+
+            <button type="button" id="fecharConfirmacao">
+                Ok!
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+        <div class="rodape">
+            <p>© 2026 Mundo Pet - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/sessao.js"></script>
+    <script src="js/adotar.js"></script>
+    
+    
+</body>
+
+</html>
